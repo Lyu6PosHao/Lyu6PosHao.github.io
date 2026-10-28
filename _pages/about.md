@@ -334,7 +334,7 @@ redirect_from:
             <a href="https://arxiv.org/abs/2505.07889">Paper</a>
             {% include github-repo-link.html repo="YuyangSunshine/bioprotocolbench" %}
             <a href="https://huggingface.co/datasets/BioProBench/BioProBench">Dataset</a>
-            <span class="lzh-pub-metric">100K+ downloads</span>
+            <span class="lzh-pub-metric">300K+ downloads</span>
           </div>
         </div>
       </article>
