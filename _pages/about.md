@@ -254,8 +254,8 @@ redirect_from:
       (co-advised by <a href="https://yuanli2333.github.io/">Prof. Li Yuan</a>).
     </p>
     <p class="lzh-lede">
-      I build AI systems for scientific discovery along two complementary research directions:
-      <strong>molecular and protein understanding and design</strong>, and
+      I focus on AI for Science along two complementary research directions:
+      <strong>LLMs with intrinsic protein and molecular capabilities</strong>, and
       <strong>dry&ndash;wet closed-loop automated laboratories</strong>.
       Across both directions, I work with multimodal LLMs, LLM mid-training and post-training, and agents.
     </p>
