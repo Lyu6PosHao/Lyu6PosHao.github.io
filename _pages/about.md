@@ -492,6 +492,9 @@ redirect_from:
       <div class="lzh-time-item">
         <p>Leo KoGuan Scholarship, Peking University · 2026</p>
       </div>
+      <div class="lzh-time-item">
+        <p>Top Ten Students Award, National Engineering Research Center of Visual Technology, Peking University · 2026</p>
+      </div>
     </div>
   </section>
 
@@ -499,7 +502,7 @@ redirect_from:
     <h2 class="lzh-section-title">Academic Service</h2>
     <div class="lzh-timeline">
       <div class="lzh-time-item">
-        <p>Reviewer, AAAI and NeurIPS</p>
+        <p>Reviewer, AAAI, NeurIPS, and ICLR</p>
       </div>
     </div>
   </section>
